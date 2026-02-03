@@ -27,3 +27,6 @@ const styles = StyleSheet.create({
     paddingVertical: 15,
   },
 });
+// - cd firstProject
+// - npm run android
+// - npm run ios
